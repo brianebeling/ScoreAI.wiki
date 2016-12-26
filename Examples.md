@@ -13,11 +13,11 @@
     
             qualifierA.AddScorer(new ExampleScorer(0)); 
             qualifierA.AddScorer(new ExampleScorer(5));
-            qualifierA.SetAction(new ExampleAction("Qualifier A choosen!");
+            qualifierA.SetAction(new ExampleAction("Qualifier A chosen!");
     
             qualifierB.AddScorer(new ExampleScorer(5000)); 
             qualifierB.AddScorer(new ExampleScorer(0));
-            qualifierA.SetAction(new ExampleAction("Qualifier B choosen!");
+            qualifierA.SetAction(new ExampleAction("Qualifier B chosen!");
     
             selector.AddQualifier(qualifierA);
             selector.AddQualifier(qualifierB);
@@ -56,6 +56,6 @@
         }
     }
 
-Output: Qualifier A choosen!
+Output: Qualifier A chosen!
 
 Because QualifierA scored a total of 5. But QualifierB is an AllOrNothingQualifier and one score was 0, so the whole qualifier is 0.
